@@ -1,0 +1,122 @@
+[
+  {
+    "key": "claimant_full_name",
+    "label": "Claimant's full name",
+    "description": "Full legal name of the person or entity raising the claim",
+    "example": "Rajesh Kumar",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "claimant_address",
+    "label": "Claimant's address",
+    "description": "Complete postal address of the claimant",
+    "example": "123, MG Road, Bengaluru, Karnataka - 560001",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "incident_date",
+    "label": "Date of incident",
+    "description": "The date on which the insured event occurred (ISO 8601 format)",
+    "example": "2025-07-12",
+    "required": true,
+    "dtype": "date",
+    "regex": "^\\d{4}-\\d{2}-\\d{2}$",
+    "enum": null
+  },
+  {
+    "key": "policy_number",
+    "label": "Policy number",
+    "description": "Insurance policy reference number as printed on the policy schedule",
+    "example": "302786965",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "policy_type",
+    "label": "Type of policy",
+    "description": "The category of insurance policy",
+    "example": "Motor Vehicle Comprehensive Insurance",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": ["Motor Vehicle", "Health", "Life", "Property", "Travel", "Other"]
+  },
+  {
+    "key": "insurer_name",
+    "label": "Insurance company name",
+    "description": "Full registered name of the insurance company",
+    "example": "National Insurance Company Limited",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "insurer_address",
+    "label": "Insurer's address",
+    "description": "Registered or branch office address of the insurance company",
+    "example": "3, Middleton Street, Kolkata, West Bengal - 700071",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "incident_description",
+    "label": "Description of incident",
+    "description": "Detailed description of the insured event that occurred",
+    "example": "Vehicle accident resulting in damage to front bumper and hood",
+    "required": true,
+    "dtype": "text",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "incident_location",
+    "label": "Location of incident",
+    "description": "Place where the insured event occurred",
+    "example": "NH-48, near Peenya Junction, Bengaluru",
+    "required": true,
+    "dtype": "string",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "demand_amount_inr",
+    "label": "Claim amount (INR)",
+    "description": "Total principal claim amount in Indian Rupees, excluding interest or other charges",
+    "example": "450000",
+    "required": true,
+    "dtype": "number",
+    "regex": null,
+    "enum": null
+  },
+  {
+    "key": "notice_date",
+    "label": "Date of this notice",
+    "description": "The date on which this notice is being issued",
+    "example": "2025-08-01",
+    "required": true,
+    "dtype": "date",
+    "regex": "^\\d{4}-\\d{2}-\\d{2}$",
+    "enum": null
+  },
+  {
+    "key": "response_deadline_days",
+    "label": "Response deadline (days)",
+    "description": "Number of days from notice date within which response is expected",
+    "example": "15",
+    "required": false,
+    "dtype": "number",
+    "regex": null,
+    "enum": null
+  }
+]
